@@ -2,6 +2,7 @@ import { useMemo } from 'react';
 import { AmountText } from '../components/AmountText';
 import { BigButton } from '../components/BigButton';
 import { BottomNav } from '../components/BottomNav';
+import { TotalsCard } from '../components/TotalsCard';
 import { Card } from '../components/Card';
 import { ClockBanner } from '../components/ClockBanner';
 import { HideBanner } from '../components/HideBanner';
@@ -90,16 +91,7 @@ function FullHome({ shopName }: { shopName: string }) {
         {/* Offered once the first entry is written, not before: first the work, then the install */}
         {view && view.recent.length > 0 && <InstallCard />}
 
-        <div className="flex flex-col gap-3">
-          <Card className="flex items-center justify-between gap-3">
-            <p className="text-body font-extrabold text-ink">{t('leneHain')}</p>
-            <AmountText amount={view?.sum.leneHain ?? 0} size="l" tone="out" room="210px" />
-          </Card>
-          <Card className="flex items-center justify-between gap-3">
-            <p className="text-body font-extrabold text-ink">{t('deneHain')}</p>
-            <AmountText amount={view?.sum.deneHain ?? 0} size="l" room="210px" />
-          </Card>
-        </div>
+        <TotalsCard lene={view?.sum.leneHain ?? 0} dene={view?.sum.deneHain ?? 0} />
 
         {/* Profit shows what goods cost, so only the owner and a manager get the door to it */}
         {canSeeProfit(role) && (

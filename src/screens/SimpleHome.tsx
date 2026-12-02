@@ -1,8 +1,6 @@
 import { useMemo, useState } from 'react';
-import { AmountText } from '../components/AmountText';
 import { BigButton } from '../components/BigButton';
 import { BottomNav } from '../components/BottomNav';
-import { Card } from '../components/Card';
 import { ClockBanner } from '../components/ClockBanner';
 import { EmptyState } from '../components/EmptyState';
 import { HideBanner } from '../components/HideBanner';
@@ -11,6 +9,7 @@ import { MicButton } from '../components/MicButton';
 import { PartyRow } from '../components/PartyRow';
 import { ScreenHeader } from '../components/ScreenHeader';
 import { SearchBar } from '../components/SearchBar';
+import { TotalsCard } from '../components/TotalsCard';
 import { SyncBadge } from '../components/SyncBadge';
 import { partiesRepo, statsRepo, useLive } from '../data';
 import { useT } from '../i18n/i18n';
@@ -65,14 +64,7 @@ export function SimpleHome({ shopName }: { shopName: string }) {
       <div className="flex flex-col gap-3 px-gutter pt-4">
         <HideBanner />
         <ClockBanner />
-        <Card className="flex items-center justify-between gap-3">
-          <p className="text-body font-extrabold text-ink">{t('leneHain')}</p>
-          <AmountText amount={view?.sum.leneHain ?? 0} size="l" tone="out" room="210px" />
-        </Card>
-        <Card className="flex items-center justify-between gap-3">
-          <p className="text-body font-extrabold text-ink">{t('deneHain')}</p>
-          <AmountText amount={view?.sum.deneHain ?? 0} size="l" room="210px" />
-        </Card>
+        <TotalsCard lene={view?.sum.leneHain ?? 0} dene={view?.sum.deneHain ?? 0} />
       </div>
 
       {!none && (

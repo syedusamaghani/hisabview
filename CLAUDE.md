@@ -304,4 +304,4 @@ Then STOP and wait for my "OK".
 - Not done / limits: a guest who clears the browser data loses the khata (it was never on a server); the backup FILE in Settings works for guests and is the safety net to mention; staff invites need a login; simple mode is per phone, not synced.
 
 ## Look (caramel theme)
-Default style "bold" now uses a warm caramel palette (primary #AE6838, warm off-white page, dark brown ink), 22px cards, soft shadows and the Sora font (Urdu stays Noto Naskh). Red/green are still only for money. All values are in src/design/tokens.ts.
+Default style "bold" uses a clean blue palette (primary #1D5BD8, light blue-grey page, navy ink), 20px white cards with soft shadows, coloured letter avatars, one TotalsCard on Home, and the Plus Jakarta Sans font (Urdu stays Noto Naskh). Red/green are only for money. All values are in src/design/tokens.ts.
