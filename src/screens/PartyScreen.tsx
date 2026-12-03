@@ -310,7 +310,7 @@ function HistoryRow({ entry, party, balanceAfter, open, canChange, onToggle, onC
       {cancelled ? (
         <div className="p-3">{body}</div>
       ) : (
-        <button type="button" onClick={onToggle} aria-expanded={open} className="block min-h-[68px] w-full rounded-card p-3 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent">
+        <button type="button" onClick={onToggle} aria-expanded={open} className="block min-h-[56px] w-full rounded-card p-3 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent">
           {body}
         </button>
       )}

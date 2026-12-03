@@ -257,7 +257,7 @@ export function TradeScreen({ mode }: { mode: TradeMode }) {
           <ul className="flex flex-col gap-2">
             {products.map(({ product, stock }) => (
               <li key={product.id}>
-                <button type="button" onClick={() => choose(product)} className="flex min-h-[64px] w-full items-center justify-between gap-3 rounded-card border-[1.5px] border-line bg-surface p-3 text-start shadow-card focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent">
+                <button type="button" onClick={() => choose(product)} className="flex min-h-[56px] w-full items-center justify-between gap-3 rounded-card border-[1.5px] border-line bg-surface p-3 text-start shadow-card focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent">
                   <span dir="auto" className="min-w-0 flex-1 truncate text-body font-extrabold">{product.name}</span>
                   <bdi className="shrink-0 text-label text-inkSoft">{qtyText(t, stock, product)}</bdi>
                 </button>

@@ -38,7 +38,7 @@ export function BigButton({ variant = 'primary', size = 'md', icon, full, classN
       className={cx(base, variants[variant], size === 'lg' ? 'min-h-tapLg' : 'min-h-tap', full && 'w-full', className)}
       {...rest}
     >
-      {icon && <Icon name={icon} size={size === 'lg' ? 26 : 24} />}
+      {icon && <Icon name={icon} size={size === 'lg' ? 22 : 20} />}
       {children}
     </button>
   );

@@ -162,8 +162,8 @@ export function styleVars(id: StyleId): Record<string, string> {
     '--r-card': look.radius.card,
     '--r-button': look.radius.button,
     '--r-header': look.headerRadius,
-    '--fw-heavy': look.minimal ? '700' : '800',
-    '--fw-bold': look.minimal ? '600' : '700',
+    '--fw-heavy': look.minimal ? '600' : '800',
+    '--fw-bold': look.minimal ? '500' : '700',
     '--s-card': look.minimal ? `0 6px 22px rgba(${sh}, 0.08)` : `0 3px 14px rgba(${sh}, 0.10)`,
     '--s-dock': look.minimal ? `0 -1px 0 ${c.line}` : `0 -4px 18px rgba(${sh}, 0.10)`,
     '--s-btn': look.minimal ? 'none' : 'inset 0 -4px 0 rgba(0, 0, 0, 0.22)',
@@ -205,25 +205,25 @@ export const colorKeys = [
 ] as const;
 
 export const spacing = {
-  tap: '56px', // smallest allowed tap target
-  tapLg: '68px', // big action buttons (Diye / Mile)
-  mic: '88px',
-  micXL: '128px', // the big mic on the voice screen
+  tap: '48px', // smallest allowed tap target
+  tapLg: '56px', // big action buttons (Diye / Mile)
+  mic: '72px',
+  micXL: '104px', // the big mic on the voice screen
   gutter: '16px', // side padding of every screen
 };
 
 export const radius = { pill: '999px' }; // card and button radius change with the style (CSS variables)
 
 export const fontSize = {
-  caption: '14px',
-  label: '16px',
-  body: '18px',
-  title: '24px',
-  display: '32px',
-  amountS: '20px',
-  amountM: 'min(27px, 7.6vw)', // fits two side-by-side cards at 360px
-  amountL: '40px',
-  amountXL: '64px',
+  caption: '12px',
+  label: '14px',
+  body: '15px',
+  title: '20px',
+  display: '26px',
+  amountS: '16px',
+  amountM: 'min(20px, 5.8vw)', // fits two side-by-side cards at 360px
+  amountL: '28px',
+  amountXL: '44px',
 };
 
 // Animations stay under 300ms (and are switched off for "reduce motion").

@@ -28,7 +28,7 @@ export function ScreenHeader({ title, subtitle, onBack, right, variant = 'brand'
         className,
       )}
     >
-      <div className="flex min-h-[64px] items-center gap-2">
+      <div className="flex min-h-[56px] items-center gap-2">
         {onBack && <IconButton icon="back" flip label={t('back')} tone={brand ? 'header' : 'onPage'} onClick={onBack} />}
         <div className="min-w-0 flex-1">
           <h1 className="truncate text-title font-extrabold leading-tight">{title}</h1>

@@ -54,16 +54,16 @@ html[lang='ur'] body {
   line-height: 1.7;
 }
 :lang(ur) .text-caption {
-  font-size: 16px;
+  font-size: 14px;
 }
 :lang(ur) .text-label {
-  font-size: 18px;
+  font-size: 16px;
 }
 :lang(ur) button.text-body {
-  font-size: 21px;
+  font-size: 17px;
 }
 :lang(ur) .text-display {
-  font-size: 34px;
+  font-size: 28px;
 }
 /* Latin letters and numbers inside Urdu keep the system font */
 bdi,

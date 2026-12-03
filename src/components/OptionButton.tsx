@@ -19,7 +19,7 @@ export function OptionButton({ title, subtitle, right, center, wrap, onClick, cl
       type="button"
       onClick={onClick}
       className={cx(
-        'flex min-h-[76px] w-full items-center gap-3 rounded-card border-2 border-primary bg-surface px-4 py-3 text-start shadow-card',
+        'flex min-h-[56px] w-full items-center gap-3 rounded-card border-2 border-primary bg-surface px-4 py-3 text-start shadow-card',
         'transition-transform duration-fast active:scale-[0.99]',
         'focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-accent',
         className,

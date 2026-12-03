@@ -14,7 +14,7 @@ export function ListeningView({ heard, working, onStop, onType, onBack }: Props)
   const { t } = useT();
   return (
     <main className="mx-auto flex h-[100dvh] max-w-app flex-col overflow-hidden bg-primary text-primaryInk">
-      <header className="flex min-h-[64px] shrink-0 items-center gap-2 px-gutter pt-[calc(env(safe-area-inset-top,0px)+8px)]">
+      <header className="flex min-h-[56px] shrink-0 items-center gap-2 px-gutter pt-[calc(env(safe-area-inset-top,0px)+8px)]">
         <IconButton icon="back" flip label={t('back')} tone="onBrand" onClick={onBack} />
         <h1 className="flex-1 truncate text-title font-extrabold">{t('voiceTitle')}</h1>
       </header>
@@ -24,7 +24,7 @@ export function ListeningView({ heard, working, onStop, onType, onBack }: Props)
           <ListeningMic active={!working} label={t('mic')} size={96} />
         </div>
         <p role="status" className="min-h-[32px] text-title font-extrabold text-accent">{working ? '' : t('listening')}</p>
-        <div aria-live="polite" className="flex max-h-[28vh] min-h-[72px] w-full items-center justify-center overflow-y-auto rounded-card bg-surface p-4 text-center">
+        <div aria-live="polite" className="flex max-h-[28vh] min-h-[48px] w-full items-center justify-center overflow-y-auto rounded-card bg-surface p-4 text-center">
           <p dir="auto" className={heard ? 'text-title font-extrabold leading-snug text-ink' : 'text-body text-inkSoft'}>
             {heard || t('voiceHint')}
           </p>

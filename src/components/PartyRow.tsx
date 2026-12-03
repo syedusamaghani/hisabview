@@ -17,11 +17,11 @@ export function PartyRow({ name, identifier, balance, onClick }: Props) {
       type="button"
       onClick={onClick}
       className={
-        'flex min-h-[76px] w-full items-center gap-3 rounded-card border border-line bg-surface p-3 text-start shadow-card ' +
+        'flex min-h-[56px] w-full items-center gap-3 rounded-card border border-line bg-surface p-3 text-start shadow-card ' +
         'transition-transform duration-fast active:scale-[0.99] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-accent'
       }
     >
-      <span aria-hidden="true" className={'grid size-12 shrink-0 place-items-center rounded-full text-title font-extrabold ' + tint(name)}>
+      <span aria-hidden="true" className={'grid size-11 shrink-0 place-items-center rounded-full text-body font-bold ' + tint(name)}>
         {Array.from(name.trim())[0]?.toUpperCase()}
       </span>
       <span className="min-w-0 flex-1">

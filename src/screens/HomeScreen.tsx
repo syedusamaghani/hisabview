@@ -180,7 +180,7 @@ function RecentRow({ entry, name }: { entry: Entry; name: string }) {
       type="button"
       onClick={() => navigate(`/party/${entry.party_id}`)}
       className={
-        'flex min-h-[68px] w-full items-center gap-3 rounded-card border-[1.5px] border-line bg-surface p-3 text-start shadow-card ' +
+        'flex min-h-[56px] w-full items-center gap-3 rounded-card border-[1.5px] border-line bg-surface p-3 text-start shadow-card ' +
         'focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-accent'
       }
     >
