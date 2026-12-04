@@ -37,7 +37,7 @@ export const rangeOfPicked = (p: Picked): DayRange => rangeFor(p.kind, dayKeyOf(
 export function RangeBar({ value, onChange }: { value: Picked; onChange: (next: Picked) => void }) {
   const { t, lang } = useT();
   const today = dayKeyOf(new Date());
-  const field = 'min-h-tap w-full rounded-button border-[1.5px] border-line bg-surface px-3 text-body font-semibold text-ink';
+  const field = 'min-h-tap w-full rounded-button border border-line bg-surface px-3 text-body font-semibold text-ink';
   return (
     <div className="flex flex-col gap-3">
       <div className="flex flex-wrap gap-2" role="group" aria-label={t('dashTitle')}>

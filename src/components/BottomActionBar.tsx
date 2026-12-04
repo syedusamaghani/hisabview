@@ -25,7 +25,7 @@ export function BottomActionBar({ children, className }: { children: ReactNode; 
       ref={ref}
       className={cx(
         'scallop fixed inset-x-0 bottom-0 z-30 bg-surface shadow-dock',
-        'px-gutter pb-[calc(14px+env(safe-area-inset-bottom,0px))] pt-[22px]',
+        'px-gutter pb-[calc(10px+env(safe-area-inset-bottom,0px))] pt-3',
       )}
     >
       <div className={cx('mx-auto max-w-app', className)}>{children}</div>

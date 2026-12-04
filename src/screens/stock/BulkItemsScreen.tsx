@@ -11,7 +11,7 @@ import { canManageStock } from '../../lib/permissions';
 import { goBack, navigate } from '../../lib/router';
 import { fill } from './stockText';
 
-const cell = 'min-h-[48px] w-full rounded-button border-[1.5px] border-line bg-surface px-3 text-body font-bold text-ink focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent';
+const cell = 'min-h-[48px] w-full rounded-button border border-line bg-surface px-3 text-body font-bold text-ink focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent';
 
 // Many items at once: paste or load a list, it becomes a table of name + price, the person fixes it, then saves.
 // Nothing is saved before the Save button. Names that already exist are skipped, never changed.
@@ -132,7 +132,7 @@ export default function BulkItemsScreen() {
                   <input dir="auto" aria-label={t('bulkName')} placeholder={t('bulkName')} value={r.name} maxLength={120} onChange={(e) => change(i, { name: e.target.value })} className={cell} />
                   <div className="flex items-center gap-2">
                     <input dir="ltr" inputMode="numeric" aria-label={t('bulkPrice')} placeholder={t('bulkPrice')} value={r.price} maxLength={9} onChange={(e) => change(i, { price: e.target.value.replace(/\D/g, '') })} className={`${cell} min-w-0 flex-1`} />
-                    <button type="button" aria-label={t('tRemove')} onClick={() => setRows((prev) => prev.filter((_, k) => k !== i))} className="grid size-[44px] shrink-0 place-items-center rounded-button border-[1.5px] border-line bg-surface text-body font-extrabold text-ink">×</button>
+                    <button type="button" aria-label={t('tRemove')} onClick={() => setRows((prev) => prev.filter((_, k) => k !== i))} className="grid size-[44px] shrink-0 place-items-center rounded-button border border-line bg-surface text-body font-extrabold text-ink">×</button>
                   </div>
                 </li>
               ))}

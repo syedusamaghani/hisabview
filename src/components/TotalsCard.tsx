@@ -7,7 +7,7 @@ export function TotalsCard({ lene, dene }: { lene: number; dene: number }) {
   const { t } = useT();
   const room = '((min(100vw, 480px) - 32px) / 2 - 36px)';
   return (
-    <section className="grid grid-cols-2 rounded-card border border-line bg-surface p-4 shadow-card" aria-label={`${t('leneHain')} / ${t('deneHain')}`}>
+    <section className="grid grid-cols-2 rounded-card border border-line bg-surface p-3.5 shadow-card" aria-label={`${t('leneHain')} / ${t('deneHain')}`}>
       <div className="min-w-0 pe-3">
         <p className="text-label font-bold text-inkSoft">{t('leneHain')}</p>
         <AmountText amount={lene} size="m" tone="out" room={room} />

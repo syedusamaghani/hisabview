@@ -234,7 +234,7 @@ function ActionTile({ icon, label, onClick, pressed }: { icon: IconName; label: 
       onClick={onClick}
       aria-pressed={pressed}
       className={cx(
-        'flex min-h-[92px] flex-col items-center justify-center gap-2 rounded-card border-[1.5px] p-2 text-center shadow-card transition-colors duration-fast',
+        'flex min-h-[68px] flex-col items-center justify-center gap-2 rounded-card border-[1.5px] p-2 text-center shadow-card transition-colors duration-fast',
         'focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-accent',
         pressed ? 'border-primary bg-primarySoft' : 'border-line bg-surface',
       )}
@@ -306,7 +306,7 @@ function HistoryRow({ entry, party, balanceAfter, open, canChange, onToggle, onC
   );
 
   return (
-    <li ref={rowRef} className={cx('scroll-mb-[calc(var(--bar-h)+24px)] rounded-card border-[1.5px] border-line bg-surface shadow-card', cancelled && 'opacity-60')}>
+    <li ref={rowRef} className={cx('scroll-mb-[calc(var(--bar-h)+24px)] rounded-card border border-line bg-surface shadow-card', cancelled && 'opacity-60')}>
       {cancelled ? (
         <div className="p-3">{body}</div>
       ) : (

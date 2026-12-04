@@ -161,7 +161,7 @@ function MoveRow({ move, product, name }: { move: StockMove; product: Product; n
   const { t, lang } = useT();
   const plus = move.qty_base > 0;
   return (
-    <li className={cx('flex items-center gap-3 rounded-card border-[1.5px] border-line bg-surface p-3 shadow-card')}>
+    <li className={cx('flex items-center gap-3 rounded-card border border-line bg-surface p-3 shadow-card')}>
       <span className="grid size-11 shrink-0 place-items-center rounded-full bg-primarySoft text-primary"><Icon name={plus ? 'down' : 'up'} size={24} /></span>
       <span className="min-w-0 flex-1 text-start">
         <span className="block text-body font-extrabold">{t(MOVE_TEXT[move.kind])}{name ? ` · ` : ''}{name && <bdi>{name}</bdi>}</span>

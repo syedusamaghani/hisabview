@@ -13,7 +13,7 @@ export function Card({ tone = 'plain', pattern, stripe, className, ...rest }: Pr
   return (
     <div
       className={cx(
-        'rounded-card border-[1.5px] border-line p-4 shadow-card',
+        'rounded-card border border-line p-3.5 shadow-card',
         tone === 'soft' ? 'bg-primarySoft' : 'bg-surface',
         pattern && 'bg-jaliSoft',
         stripe && 'border-s-[6px] border-s-accent',

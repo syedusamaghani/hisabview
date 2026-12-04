@@ -70,7 +70,7 @@ export function FeedbackScreen() {
           onChange={(e) => setMessage(e.target.value)}
           placeholder={t('feedbackPlaceholder')}
           aria-label={t('feedbackTitle')}
-          className="min-h-[140px] w-full rounded-button border-[1.5px] border-line bg-surface p-4 text-body font-semibold text-ink shadow-card placeholder:font-normal placeholder:text-inkSoft/90 focus:border-primary focus:outline focus:outline-[3px] focus:outline-accent"
+          className="min-h-[140px] w-full rounded-button border border-line bg-surface p-4 text-body font-semibold text-ink shadow-card placeholder:font-normal placeholder:text-inkSoft/90 focus:border-primary focus:outline focus:outline-[3px] focus:outline-accent"
         />
       </div>
       <BottomActionBar>

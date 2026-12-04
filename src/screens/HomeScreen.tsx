@@ -98,7 +98,7 @@ function FullHome({ shopName }: { shopName: string }) {
           <button
             type="button"
             onClick={() => navigate('/dashboard')}
-            className="flex min-h-tapLg items-center gap-3 rounded-card border-[1.5px] border-line bg-surface px-4 text-start shadow-card focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent"
+            className="flex min-h-tapLg items-center gap-3 rounded-card border border-line bg-surface px-4 text-start shadow-card focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent"
           >
             <span className="grid size-11 shrink-0 place-items-center rounded-full bg-primarySoft text-primary"><Icon name="chart" size={24} /></span>
             <span className="flex-1 text-body font-extrabold text-ink">{t('dashTitle')}</span>
@@ -180,7 +180,7 @@ function RecentRow({ entry, name }: { entry: Entry; name: string }) {
       type="button"
       onClick={() => navigate(`/party/${entry.party_id}`)}
       className={
-        'flex min-h-[56px] w-full items-center gap-3 rounded-card border-[1.5px] border-line bg-surface p-3 text-start shadow-card ' +
+        'flex min-h-[56px] w-full items-center gap-3 rounded-card border border-line bg-surface p-3 text-start shadow-card ' +
         'focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-accent'
       }
     >

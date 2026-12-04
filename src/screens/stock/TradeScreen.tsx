@@ -229,7 +229,7 @@ export function TradeScreen({ mode }: { mode: TradeMode }) {
           {data && data.rows.length === 0 && <EmptyState title={t('stockEmptyTitle')} body={t('tNoItems')} buttonLabel={canManageStock(role) ? t('addProduct') : undefined} onButton={() => navigate('/stock/new')} />}
           <ul className="flex flex-col gap-2">
             {lines.map((l, i) => (
-              <li key={i} className="flex items-center gap-3 rounded-card border-[1.5px] border-line bg-surface p-3 shadow-card">
+              <li key={i} className="flex items-center gap-3 rounded-card border border-line bg-surface p-3 shadow-card">
                 <span className="min-w-0 flex-1 text-start">
                   <span dir="auto" className="block truncate text-body font-extrabold">{l.product.name}</span>
                   <bdi className="block text-label text-inkSoft">
@@ -257,7 +257,7 @@ export function TradeScreen({ mode }: { mode: TradeMode }) {
           <ul className="flex flex-col gap-2">
             {products.map(({ product, stock }) => (
               <li key={product.id}>
-                <button type="button" onClick={() => choose(product)} className="flex min-h-[56px] w-full items-center justify-between gap-3 rounded-card border-[1.5px] border-line bg-surface p-3 text-start shadow-card focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent">
+                <button type="button" onClick={() => choose(product)} className="flex min-h-[56px] w-full items-center justify-between gap-3 rounded-card border border-line bg-surface p-3 text-start shadow-card focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent">
                   <span dir="auto" className="min-w-0 flex-1 truncate text-body font-extrabold">{product.name}</span>
                   <bdi className="shrink-0 text-label text-inkSoft">{qtyText(t, stock, product)}</bdi>
                 </button>

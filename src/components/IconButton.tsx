@@ -25,7 +25,7 @@ export function IconButton({ icon, label, tone = 'onPage', flip, className, type
       )}
       {...rest}
     >
-      <Icon name={icon} size={28} className={flip ? 'rtl:-scale-x-100' : undefined} />
+      <Icon name={icon} size={22} className={flip ? 'rtl:-scale-x-100' : undefined} />
     </button>
   );
 }

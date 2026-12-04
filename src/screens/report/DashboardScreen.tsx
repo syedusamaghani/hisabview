@@ -196,7 +196,7 @@ export function DashboardScreen() {
           </ul>
         </Card>
 
-        <button type="button" onClick={() => navigate('/today')} className="flex min-h-tap items-center gap-2 rounded-card border-[1.5px] border-line bg-surface px-4 text-start shadow-card">
+        <button type="button" onClick={() => navigate('/today')} className="flex min-h-tap items-center gap-2 rounded-card border border-line bg-surface px-4 text-start shadow-card">
           <span className="flex-1 text-body font-extrabold text-ink">{t('dTxns')} · <bdi>{fill(t('dTxnsCount'), { n: String(view?.todayCount ?? 0) })}</bdi></span>
           <Icon name="back" size={26} className="rotate-180 text-primary rtl:rotate-0" />
         </button>

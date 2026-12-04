@@ -173,7 +173,7 @@ export function TodayRow({ entry, name, showDay, open, canChange, onToggle, onCa
   );
 
   return (
-    <li ref={rowRef} className={cx('scroll-mb-[calc(var(--bar-h)+24px)] rounded-card border-[1.5px] border-line bg-surface shadow-card', cancelled && 'opacity-60')}>
+    <li ref={rowRef} className={cx('scroll-mb-[calc(var(--bar-h)+24px)] rounded-card border border-line bg-surface shadow-card', cancelled && 'opacity-60')}>
       {cancelled ? (
         <div className="p-3">{body}</div>
       ) : (

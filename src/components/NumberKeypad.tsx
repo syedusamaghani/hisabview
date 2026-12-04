@@ -13,7 +13,7 @@ type Props = {
 const KEYS = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '00', '0', 'back'] as const;
 
 const keyClass = cx(
-  'grid h-16 place-items-center rounded-button border-[1.5px] border-line bg-surface text-display font-extrabold text-ink',
+  'grid h-16 place-items-center rounded-button border border-line bg-surface text-display font-extrabold text-ink',
   'transition-colors duration-fast active:bg-primarySoft',
   'focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent',
 );

@@ -75,7 +75,7 @@ export const looks: Record<StyleId, Look> = {
       btnInk: '#FFFFFF',
       ringBtn: '#C7D5F0',
     },
-    radius: { card: '20px', button: '16px' },
+    radius: { card: '16px', button: '12px' },
     shadowColor: '29, 91, 216',
     minimal: true,
     headerRadius: '0px',
@@ -205,9 +205,9 @@ export const colorKeys = [
 ] as const;
 
 export const spacing = {
-  tap: '48px', // smallest allowed tap target
-  tapLg: '56px', // big action buttons (Diye / Mile)
-  mic: '72px',
+  tap: '44px', // smallest allowed tap target
+  tapLg: '48px', // big action buttons (Diye / Mile)
+  mic: '64px',
   micXL: '104px', // the big mic on the voice screen
   gutter: '16px', // side padding of every screen
 };
@@ -216,14 +216,14 @@ export const radius = { pill: '999px' }; // card and button radius change with t
 
 export const fontSize = {
   caption: '12px',
-  label: '14px',
-  body: '15px',
-  title: '20px',
-  display: '26px',
-  amountS: '16px',
-  amountM: 'min(20px, 5.8vw)', // fits two side-by-side cards at 360px
-  amountL: '28px',
-  amountXL: '44px',
+  label: '13px',
+  body: '14px',
+  title: '18px',
+  display: '22px',
+  amountS: '15px',
+  amountM: 'min(18px, 5.2vw)', // fits two side-by-side cards at 360px
+  amountL: '24px',
+  amountXL: '34px',
 };
 
 // Animations stay under 300ms (and are switched off for "reduce motion").

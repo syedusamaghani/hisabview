@@ -35,7 +35,7 @@ export function PrivacyScreen({ onBack }: { onBack: () => void }) {
               type="button"
               onClick={() => setLang(l)}
               lang={l === 'ur' ? 'ur' : 'en'}
-              className="min-h-tap rounded-full border-[1.5px] border-line bg-surface px-5 text-body font-bold text-primary focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent"
+              className="min-h-tap rounded-full border border-line bg-surface px-5 text-body font-bold text-primary focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-accent"
             >
               {l === 'ur' ? text.langUr.ur : l === 'en' ? text.langEn.ro : text.langRo.ro}
             </button>

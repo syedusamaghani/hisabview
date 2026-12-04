@@ -23,12 +23,12 @@ export function ScreenHeader({ title, subtitle, onBack, right, variant = 'brand'
   return (
     <header
       className={cx(
-        'px-gutter pb-4 pt-[calc(env(safe-area-inset-top,0px)+8px)]',
+        'px-gutter pb-2 pt-[calc(env(safe-area-inset-top,0px)+4px)]',
         brand ? 'rounded-b-[var(--r-header)] border-b border-headerLine bg-headerBg bg-jali text-headerInk' : 'text-ink',
         className,
       )}
     >
-      <div className="flex min-h-[56px] items-center gap-2">
+      <div className="flex min-h-[48px] items-center gap-2">
         {onBack && <IconButton icon="back" flip label={t('back')} tone={brand ? 'header' : 'onPage'} onClick={onBack} />}
         <div className="min-w-0 flex-1">
           <h1 className="truncate text-title font-extrabold leading-tight">{title}</h1>

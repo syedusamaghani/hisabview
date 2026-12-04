@@ -7,7 +7,7 @@ export function Chip({ className, type = 'button', ...rest }: ButtonHTMLAttribut
     <button
       type={type}
       className={cx(
-        'min-h-tap rounded-full border-[1.5px] border-line bg-surface px-4 text-body font-bold text-primary',
+        'min-h-tap rounded-full border border-line bg-surface px-4 text-body font-bold text-primary',
         'transition-colors duration-fast active:bg-primarySoft',
         'focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-accent',
         className,

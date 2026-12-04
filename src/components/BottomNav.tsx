@@ -29,13 +29,13 @@ export function NavTabs({ active, onSelect, hide = [] }: { active: Tab; onSelect
           onClick={() => onSelect(tab)}
           aria-current={tab === active ? 'page' : undefined}
           className={cx(
-            'flex min-h-[52px] flex-col items-center justify-center gap-0.5 rounded-button transition-colors duration-fast',
+            'flex min-h-[48px] flex-col items-center justify-center gap-0.5 rounded-button transition-colors duration-fast',
             'focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-accent',
             tab === active ? 'bg-primarySoft text-primary' : 'text-inkSoft',
           )}
         >
-          <Icon name={icon} size={24} />
-          <span className="text-caption font-extrabold leading-tight">{t(label)}</span>
+          <Icon name={icon} size={22} />
+          <span className="text-caption font-semibold leading-tight">{t(label)}</span>
         </button>
       ))}
     </nav>

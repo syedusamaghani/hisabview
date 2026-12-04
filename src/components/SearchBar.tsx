@@ -9,7 +9,7 @@ export function SearchBar({ value, onChange, placeholder }: Props) {
   const { t } = useT();
   return (
     <div className="relative">
-      <Icon name="search" size={26} className="pointer-events-none absolute start-4 top-1/2 -translate-y-1/2 text-inkSoft" />
+      <Icon name="search" size={20} className="pointer-events-none absolute start-3.5 top-1/2 -translate-y-1/2 text-inkSoft" />
       <input
         type="text"
         inputMode="search"
@@ -20,7 +20,7 @@ export function SearchBar({ value, onChange, placeholder }: Props) {
         placeholder={placeholder}
         aria-label={t('searchLabel')}
         className={
-          'min-h-tap w-full rounded-button border-[1.5px] border-line bg-surface pe-14 ps-14 text-body font-semibold text-ink shadow-card ' +
+          'min-h-tap w-full rounded-button border border-line bg-surface pe-11 ps-11 text-body font-medium text-ink ' +
           'placeholder:font-normal placeholder:text-inkSoft/90 focus:border-primary focus:outline focus:outline-[3px] focus:outline-accent'
         }
       />

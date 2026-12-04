@@ -18,7 +18,7 @@ type Props = ButtonHTMLAttributes<HTMLButtonElement> & {
 };
 
 const base =
-  'inline-flex select-none items-center justify-center gap-2 rounded-button px-5 text-body font-extrabold ' +
+  'inline-flex select-none items-center justify-center gap-2 rounded-button px-4 text-body font-semibold ' +
   'transition-[transform,box-shadow] duration-fast active:translate-y-0.5 ' +
   'focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-accent ' +
   'disabled:pointer-events-none disabled:opacity-50';
@@ -38,7 +38,7 @@ export function BigButton({ variant = 'primary', size = 'md', icon, full, classN
       className={cx(base, variants[variant], size === 'lg' ? 'min-h-tapLg' : 'min-h-tap', full && 'w-full', className)}
       {...rest}
     >
-      {icon && <Icon name={icon} size={size === 'lg' ? 22 : 20} />}
+      {icon && <Icon name={icon} size={size === 'lg' ? 20 : 18} />}
       {children}
     </button>
   );
